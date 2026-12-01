@@ -1,0 +1,5 @@
+.claude/
+CLAUDE.md
+*.zip
+*.wav
+.ipynb_checkpoints/
